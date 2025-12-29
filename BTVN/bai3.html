@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Form Đăng Ký Sinh Viên</title>
+  </head>
+  <body>
+    <form action="" method="post">
+      <div>
+        <label for="fullname">Họ và tên:</label>
+        <input type="text" id="fullname" name="fullname" required />
+      </div>
+
+      <div>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required />
+      </div>
+
+      <div>
+        <label for="birthday">Ngày sinh:</label>
+        <input type="date" id="birthday" name="birthday" required />
+      </div>
+
+      <div>
+        <label>Giới tính:</label>
+        <input type="radio" id="male" name="gender" value="Nam" required />
+        <label for="male">Nam</label>
+
+        <input type="radio" id="female" name="gender" value="Nữ" />
+        <label for="female">Nữ</label>
+      </div>
+
+      <div>
+        <label for="phone">Số điện thoại:</label>
+        <input type="tel" id="phone" name="phone" required />
+      </div>
+
+      <div>
+        <label for="major">Chuyên ngành:</label>
+        <input type="text" id="major" name="major" required />
+      </div>
+
+      <div>
+        <label for="year">Năm nhập học:</label>
+        <input type="number" id="year" name="year" required />
+      </div>
+
+      <div>
+        <label for="gpa">Điểm GPA:</label>
+        <input
+          type="number"
+          id="gpa"
+          name="gpa"
+          step="0.01"
+          min="0"
+          max="4"
+          required
+        />
+      </div>
+
+      <div>
+        <label for="address">Địa chỉ:</label>
+        <textarea id="address" name="address" rows="3" required></textarea>
+      </div>
+
+      <div>
+        <label for="class">Lớp học:</label>
+        <select id="class" name="class" required>
+          <option value="Lớp 1">Lớp 1</option>
+          <option value="Lớp 2">Lớp 2</option>
+          <option value="Lớp 3">Lớp 3</option>
+        </select>
+      </div>
+
+      <div>
+        <label for="regdate">Ngày đăng ký học:</label>
+        <input type="datetime-local" id="regdate" name="regdate" required />
+      </div>
+
+      <div>
+        <input type="submit" value="Gửi thông tin" />
+      </div>
+    </form>
+  </body>
+</html>

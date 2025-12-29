@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Form Thông Tin Cá Nhân</title>
+  </head>
+  <body>
+    <form action="" method="post">
+      <div>
+        <label for="fullname">Họ và tên:</label>
+        <input type="text" id="fullname" name="fullname" required />
+      </div>
+
+      <div>
+        <label for="birthday">Ngày sinh:</label>
+        <input type="date" id="birthday" name="birthday" required />
+      </div>
+
+      <div>
+        <label>Giới tính:</label>
+        <input type="radio" id="male" name="gender" value="Nam" required />
+        <label for="male">Nam</label>
+        <input type="radio" id="female" name="gender" value="Nữ" />
+        <label for="female">Nữ</label>
+      </div>
+
+      <div>
+        <label for="cccd">Số căn cước công dân:</label>
+        <input type="text" id="cccd" name="cccd" required />
+      </div>
+
+      <div>
+        <label for="issuedate">Ngày cấp:</label>
+        <input type="date" id="issuedate" name="issuedate" required />
+      </div>
+
+      <div>
+        <label for="issueplace">Nơi cấp:</label>
+        <input type="text" id="issueplace" name="issueplace" required />
+      </div>
+
+      <div>
+        <label for="phone">Số điện thoại:</label>
+        <input type="tel" id="phone" name="phone" required />
+      </div>
+
+      <div>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" />
+      </div>
+
+      <div>
+        <label for="address1">Địa chỉ thường trú:</label>
+        <textarea id="address1" name="address1" rows="3" required></textarea>
+      </div>
+
+      <div>
+        <label for="address2">Địa chỉ tạm trú:</label>
+        <textarea id="address2" name="address2" rows="3"></textarea>
+      </div>
+
+      <div>
+        <label>Loại căn cước công dân:</label>
+        <input
+          type="radio"
+          id="newcccd"
+          name="cccd_type"
+          value="Mới"
+          required
+        />
+        <label for="newcccd">Căn cước công dân mới</label>
+        <input type="radio" id="oldcccd" name="cccd_type" value="Cũ" />
+        <label for="oldcccd">Căn cước công dân cũ</label>
+      </div>
+
+      <div>
+        <label for="ethnic">Dân tộc:</label>
+        <input type="text" id="ethnic" name="ethnic" required />
+      </div>
+
+      <div>
+        <label for="religion">Tôn giáo:</label>
+        <input type="text" id="religion" name="religion" />
+      </div>
+
+      <div>
+        <label for="nationality">Quốc tịch:</label>
+        <input
+          type="text"
+          id="nationality"
+          name="nationality"
+          value="Việt Nam"
+          readonly
+        />
+      </div>
+
+      <div>
+        <label for="parentname">Họ tên cha/mẹ:</label>
+        <input type="text" id="parentname" name="parentname" required />
+      </div>
+
+      <div>
+        <label for="parentcccd">Số CMND/CCCD của cha/mẹ:</label>
+        <input type="text" id="parentcccd" name="parentcccd" required />
+      </div>
+
+      <div>
+        <label for="city">Tỉnh/Thành phố:</label>
+        <select id="city" name="city" required>
+          <option value="">Chọn Tỉnh/Thành phố</option>
+          <option value="Hà Nội">Hà Nội</option>
+          <option value="TP.HCM">TP. Hồ Chí Minh</option>
+          <option value="Đà Nẵng">Đà Nẵng</option>
+          <option value="Cần Thơ">Cần Thơ</option>
+        </select>
+      </div>
+
+      <div>
+        <input type="submit" value="Gửi thông tin" />
+      </div>
+    </form>
+  </body>
+</html>
